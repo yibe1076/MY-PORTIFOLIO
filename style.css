@@ -1,0 +1,163 @@
+/* --- General Reset --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: hsla(165, 87%, 70%, 0.957);
+    color: #333;
+    line-height: 1.6;
+}
+
+/* --- Navigation --- */
+header {
+    background: #1a252f;
+    padding: 1rem 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.logo { color: white; font-size: 1.5rem; font-weight: bold; }
+
+nav ul { display: flex; list-style: none; }
+
+nav ul li { margin-left: 25px; }
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+nav ul li a:hover { color: aqua; }
+
+/* --- Hero Section --- */
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(26, 37, 47, 0.8), rgba(26, 37, 47, 0.9)), 
+                url('https://images.unsplash.com/photo-1517134191118-9d595e4c8c2b?auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding-top: 80px;
+}
+
+.profile-img {
+    width: 250px; 
+    height: 320px;
+    border-radius: 12px;
+    border: 5px solid aqua;
+    object-fit: cover;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.btn-download {
+    display: inline-block;
+    margin: 20px 0;
+    padding: 10px 25px;
+    background-color: aqua;
+    color: #1a252f;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn-download:hover { background-color: white; transform: scale(1.1); }
+
+/* --- Skills Section --- */
+.skills { padding: 80px 20px; max-width: 1200px; margin: 0 auto; text-align: center; }
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.skill-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    border-bottom: 4px solid aqua;
+    transition: all 0.3s ease;
+}
+
+/* ክሊክ ሲደረግ ጽሁፉ እንዲወጣ የሚያደርገው ክፍል */
+.skill-desc {
+    display: none; /* መጀመሪያ ተደብቋል */
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid aqua;
+    font-size: 0.9rem;
+    text-align: justify;
+    color: #444;
+}
+
+/* ክሊክ ሲደረግ (Active ሲሆን) */
+.skill-card.active {
+    background: #1a252f;
+    color: white;
+    transform: translateY(-5px);
+}
+
+.skill-card.active .skill-desc {
+    display: block; /* አሁን ይታያል */
+    color: #eee;
+}
+
+/* --- Projects Section --- */
+.projects { padding: 80px 20px; background: #f4f7f6; }
+
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.project-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.project-img { width: 100%; height: 200px; object-fit: cover; }
+
+.project-card h3, .project-card p { padding: 15px; }
+
+.tech { display: block; padding: 0 15px 15px; color: #008b8b; font-weight: bold; }
+
+/* --- Contact Section --- */
+.contact { padding: 80px 20px; background: #1a252f; color: white; text-align: center; }
+
+.contact a { color: aqua; text-decoration: none; }
+
+footer { padding: 20px; background: #0d151d; color: #777; text-align: center; }
+
+/* Responsive */
+@media (max-width: 768px) {
+    nav ul { display: none; }
+}

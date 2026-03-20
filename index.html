@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My professional portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo" style="color: aqua;">YIBELTAL Portfolio</div>
+            <ul>
+                <li><a href="#about">MY PROFILE</a></li>
+                <li><a href="#skills">ABILITY</a></li>
+                <li><a href="#projects">PROJECT</a></li>
+                <li><a href="#contact">CONTACT ME</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="about" class="hero">
+        <div class="hero-content">
+            <img src="G3wURuiUHhKkzmTNrGtRycgVW0A.jpg" alt="MY PHOTO" class="profile-img"> 
+            <h1>Hello, I am a 3rd year computer science student.</h1>
+          <a href="cv.pdf" class="btn-download" download>Download CV</a>
+          <a href="cv.pdf" class="btn-download" target="_blank">View CV</a>
+            <p style="color:RED;">I focus on software development, database administration, and problem solving.</p>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+       <div class="skills-grid">
+    <div class="skill-card" onclick="toggleSkill(this)">
+        <h3>Java & C++ (OOP)</h3>
+        <div class="skill-desc">
+            <p>Java and C++ are fundamental programming languages ​for software development. Using these languages, I have practiced Object-Oriented Programming (OOP) principles—such as Inheritance, Polymorphism, and Encapsulation—in practice. These principles help to easily manage large systems and reuse code. I have developed a Student Management System and other desktop applications in these languages.</p></div>
+
+
+    </div>
+
+    <div class="skill-card" onclick="toggleSkill(this)">
+        <h3>Python</h3>
+        <div class="skill-desc">
+            <p>Python is currently a very popular language and is used for many things (Web, Data Science, AI). I mainly use Python for Backend Logic and database connections. The simple syntax of the language helps me to do tasks quickly. I have used Python to process data and connect to the database on a Bus Control system. </p></div>
+
+
+    </div>
+
+    <div class="skill-card" onclick="toggleSkill(this)">
+        <h3>HTML, CSS & JS</h3>
+        <div class="skill-desc">
+            <p>HTML is the structure of a website, while CSS gives it style and form. JavaScript makes the website interactive. By combining these three technologies, I can build modern, visually appealing, and responsive websites that work well on both mobile and desktop. The portfolio you are viewing now is the result of these.</p>
+</div>
+
+
+    </div>
+
+    <div class="skill-card" onclick="toggleSkill(this)">
+        <h3>Advanced Database (SQL)</h3>
+        <div class="skill-desc">
+            <p>Databases are the backbone of any system. In my Fundamental and Advanced Database courses, I learned how to organize data in a systematic manner (Normalization), write complex queries (Joins, Subqueries), and maintain data security. In my Hotel Management project, I designed a SQL database that connects a large amount of data and provides fast response times.</p>
+</div>
+
+
+    </div>
+</div>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2>MAIN PROJECT</h2>
+        <div class="project-container">
+            
+            <div class="project-card">
+                <img src="Captue.PNG" alt="Student Management" class="project-img">
+                <h3>Student Management System</h3>
+                <p>It is a system built in Java and OOP and manages student information in a SQL database.</p>
+                <span class="tech">Java, SQL, OOP</span>
+            </div>
+
+            <div class="project-card">
+                <img src="Captur.PNG" alt="Bus Control System" class="project-img">
+                <h3>Online Bus Control System</h3>
+                <p>A web system that allows travelers to book tickets and control buses.</p>
+                <span class="tech">HTML, CSS, JS, Python</span>
+            </div>
+
+            <div class="project-card">
+                <img src="Capture.PNG" alt="Hotel Management" class="project-img">
+                <h3>Amazon/Hotel Management</h3>
+                <p>Hotel and sales management built using complex database relationships.</p>
+                <span class="tech">Advanced DB, Web Tech</span>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>CONTACT ME</h2>
+        <p>EMAIL፡ <a href="mailto:yibeltal06fisha@gmail.com">yibeltal06fisha@gmail.com</a></p>
+        <p>GitHub: <a href="#">github.com/CS STUDENT</a></p>
+        <p>LinkedIn: <a href="#">linkedin.com/in/yibeltal</a></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2018 YIBELTAL FISHA THIRD YEAR COMPUTER SCAINCE STUDENT PORTIFOLIO</p>
+    </footer>
+    <script>
+    function toggleSkill(card) {
+        // መጀመሪያ ሌሎች የተከፈቱ ካርዶች ካሉ ይዘጋሉ
+        const allCards = document.querySelectorAll('.skill-card');
+        allCards.forEach(c => {
+            if (c !== card) c.classList.remove('active');
+        });
+
+        // የተነካውን ካርድ መግለጫ ያሳያል ወይም ይደብቃል
+        card.classList.toggle('active');
+    }
+</script>
+
+</body>
+</html>
